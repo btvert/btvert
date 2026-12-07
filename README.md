@@ -1,3 +1,0 @@
-# btvert
-
-piss poor user
